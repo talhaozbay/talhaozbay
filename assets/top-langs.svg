@@ -8,26 +8,26 @@
 <text x="225" y="19.5" text-anchor="middle" font-size="11" fill="#7d8590">~/talhaozbay — top languages</text>
 <clipPath id="bar"><rect x="20" y="50" width="410" height="10" rx="5"/></clipPath>
 <rect x="20" y="50" width="410" height="10" rx="5" fill="#262626"/>
-<g clip-path="url(#bar)"><rect x="20.00" y="50" width="259.76" height="10" fill="#7355dd"/><rect x="279.76" y="50" width="64.70" height="10" fill="#3572A5"/><rect x="344.47" y="50" width="30.62" height="10" fill="#f1e05a"/><rect x="375.09" y="50" width="21.95" height="10" fill="#012456"/><rect x="397.04" y="50" width="18.16" height="10" fill="#b07219"/><rect x="415.20" y="50" width="6.39" height="10" fill="#663399"/></g>
+<g clip-path="url(#bar)"><rect x="20.00" y="50" width="256.86" height="10" fill="#7355dd"/><rect x="276.86" y="50" width="63.98" height="10" fill="#3572A5"/><rect x="340.84" y="50" width="33.79" height="10" fill="#f1e05a"/><rect x="374.62" y="50" width="21.71" height="10" fill="#012456"/><rect x="396.33" y="50" width="17.96" height="10" fill="#b07219"/><rect x="414.29" y="50" width="6.47" height="10" fill="#e34c26"/></g>
 <g>
   <circle cx="25" cy="96" r="5" fill="#7355dd"/>
   <text x="38" y="100" font-size="12" fill="#e6e6e6">C#</text>
-  <text x="215" y="100" font-size="12" text-anchor="end" fill="#7d8590">63.4%</text>
+  <text x="215" y="100" font-size="12" text-anchor="end" fill="#7d8590">62.6%</text>
 </g>
 <g>
   <circle cx="240" cy="96" r="5" fill="#3572A5"/>
   <text x="253" y="100" font-size="12" fill="#e6e6e6">Python</text>
-  <text x="430" y="100" font-size="12" text-anchor="end" fill="#7d8590">15.8%</text>
+  <text x="430" y="100" font-size="12" text-anchor="end" fill="#7d8590">15.6%</text>
 </g>
 <g>
   <circle cx="25" cy="130" r="5" fill="#f1e05a"/>
   <text x="38" y="134" font-size="12" fill="#e6e6e6">JavaScript</text>
-  <text x="215" y="134" font-size="12" text-anchor="end" fill="#7d8590">7.5%</text>
+  <text x="215" y="134" font-size="12" text-anchor="end" fill="#7d8590">8.2%</text>
 </g>
 <g>
   <circle cx="240" cy="130" r="5" fill="#012456"/>
   <text x="253" y="134" font-size="12" fill="#e6e6e6">PowerShell</text>
-  <text x="430" y="134" font-size="12" text-anchor="end" fill="#7d8590">5.4%</text>
+  <text x="430" y="134" font-size="12" text-anchor="end" fill="#7d8590">5.3%</text>
 </g>
 <g>
   <circle cx="25" cy="164" r="5" fill="#b07219"/>
@@ -35,8 +35,8 @@
   <text x="215" y="168" font-size="12" text-anchor="end" fill="#7d8590">4.4%</text>
 </g>
 <g>
-  <circle cx="240" cy="164" r="5" fill="#663399"/>
-  <text x="253" y="168" font-size="12" fill="#e6e6e6">CSS</text>
+  <circle cx="240" cy="164" r="5" fill="#e34c26"/>
+  <text x="253" y="168" font-size="12" fill="#e6e6e6">HTML</text>
   <text x="430" y="168" font-size="12" text-anchor="end" fill="#7d8590">1.6%</text>
 </g>
 </svg>
